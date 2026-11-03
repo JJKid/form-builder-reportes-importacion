@@ -4,11 +4,11 @@ El 3 de noviembre de 2026 se consultaron las 152 encuestas visibles en la cuenta
 
 | Resultado | Encuestas |
 | --- | ---: |
-| Sin incidencias de conversión | 108 |
-| Parcial: ajustes sin convertir, sin preguntas omitidas | 25 |
-| Parcial: preguntas o subpreguntas omitidas | 6 |
+| Sin advertencias | 108 |
+| Con advertencias, sin preguntas omitidas | 25 |
+| Con preguntas omitidas | 6 |
 | Rechazadas por condiciones que no pasan la validación | 5 |
-| Sin preguntas para contestar | 8 |
+| Vacía | 8 |
 | **Total** | **152** |
 
 Las 139 encuestas de las tres primeras filas produjeron formularios con preguntas. De las ocho sin preguntas para contestar, siete devolvieron «No groups found» y una sólo contenía grupos vacíos. Las cinco rechazadas contienen comparaciones con opciones inexistentes o con un tipo de respuesta incompatible; el HTML identifica cada expresión y las preguntas afectadas.
@@ -35,6 +35,6 @@ La comprobación de imágenes se presenta por separado del resultado de conversi
 
 ## Revisión del reporte publicado
 
-Pasaron diez pruebas del recolector y de las explicaciones del reporte, incluidas el bloqueo de escrituras, las referencias entre encuestas y la conservación de fechas al reutilizar evidencia anterior. En Chrome se comprobaron filtros, búsqueda y vista móvil. Las pruebas del generador comprobaron el tratamiento del HTML y JavaScript como datos.
+Pasaron doce pruebas del recolector y de las explicaciones del reporte, incluidas el bloqueo de escrituras, las referencias entre encuestas y la conservación de fechas al reutilizar evidencia anterior. En Chrome se comprobaron filtros, búsqueda y vista móvil. Las pruebas del generador comprobaron el tratamiento del HTML y JavaScript como datos.
 
 El [detalle por encuesta](encuestas.json) conserva los diagnósticos técnicos. El [HTML](REPORTE.html) muestra el texto de las preguntas afectadas y sus expresiones o ajustes. Las definiciones completas y los programas JavaScript no se publican en esta actualización. No se incluyen respuestas de participantes ni credenciales. El reporte de la segunda cuenta conserva sus cuatro archivos originales sin cambios.
