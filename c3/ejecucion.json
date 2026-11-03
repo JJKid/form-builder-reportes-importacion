@@ -1,0 +1,70 @@
+{
+  "startedAt": "2026-11-03T17:48:42.636097+00:00",
+  "finishedAt": "2026-11-03T18:16:53.628280+00:00",
+  "endpoint": "https://surveys.c3.unam.mx/index.php/admin/remotecontrol",
+  "readOnly": true,
+  "remoteMethods": {
+    "get_language_properties": 154,
+    "get_question_properties": 29580,
+    "get_session_key": 2,
+    "get_survey_properties": 154,
+    "list_groups": 154,
+    "list_questions": 785,
+    "list_surveys": 2,
+    "release_session_key": 2
+  },
+  "maximumConcurrentRequests": 8,
+  "surveyCount": 152,
+  "outcomes": {
+    "converted": 140,
+    "failed": 12
+  },
+  "code": {
+    "validatorSha256": "36918bf0ab712227db623ef5c30044b8a0e938d93182c4d35902944f0df06be3"
+  },
+  "readRetryCount": 2,
+  "timeoutSecondsByAttempt": [
+    120,
+    1200
+  ],
+  "packages": {
+    "survey-structure": {
+      "version": "2.2.0",
+      "buildSha256": "6762c6cb21cb745bea487582ac6cd46dadf85ef41285b5e127f11de45460845f"
+    },
+    "formly-form-parser": {
+      "version": "1.2.0",
+      "buildSha256": "45cc18b6d9475a67ca44f51ab08697e33b3f6a2eeee6297476d4ac396ab94121"
+    },
+    "survey-data-dictionary": {
+      "version": "2.2.0",
+      "buildSha256": "1c4d671d50ac1def96c994e37f51240e1a56a2e14672c51d089fd952442b54e6"
+    }
+  },
+  "resultsByDate": {
+    "2026-11-03": 152
+  },
+  "localChecks": {
+    "surveysChecked": 140,
+    "consumerFailures": 0,
+    "timerTests": {
+      "importer": 5,
+      "parser": 3,
+      "ionicChrome": 3,
+      "materialChrome": 3
+    }
+  },
+  "images": {
+    "checkedAt": "2026-11-03T18:18:24.431734+00:00",
+    "allowedHosts": [
+      "c3.unam.mx",
+      "surveys.c3.unam.mx",
+      "www.c3.unam.mx"
+    ],
+    "uniqueLinks": {
+      "not-checked": 13,
+      "unavailable": 40,
+      "available": 7
+    }
+  }
+}

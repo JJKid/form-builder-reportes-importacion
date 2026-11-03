@@ -1,20 +1,40 @@
-# Revisión de 148 encuestas de surveys.c3.unam.mx
+# Verificación de las encuestas del C3
 
-La [tabla por encuesta](REPORTE.html) contiene la conversión del 8 de octubre de 2026. Se procesaron los datos de preguntas ya guardados con el adaptador y las bibliotecas actuales. Esta revisión no consultó los servidores remotos ni envió respuestas de participantes.
+El 3 de noviembre de 2026 se consultaron las 152 encuestas visibles en la cuenta autorizada de `surveys.c3.unam.mx`. Se utilizaron las definiciones recibidas ese día y el código local actualizado de Form Builder. No fue necesario reutilizar resultados del reporte anterior.
 
 | Resultado | Encuestas |
 | --- | ---: |
-| Sin advertencias | 108 |
-| Con advertencias, sin preguntas omitidas | 23 |
-| Con preguntas omitidas | 4 |
-| Vacía | 1 |
-| Rechazada | 12 |
-| **Total** | **148** |
+| Sin incidencias de conversión | 108 |
+| Parcial: ajustes sin convertir, sin preguntas omitidas | 25 |
+| Parcial: preguntas o subpreguntas omitidas | 6 |
+| Rechazadas por condiciones que no pasan la validación | 5 |
+| Sin preguntas para contestar | 8 |
+| **Total** | **152** |
 
-Dos comprobaciones locales completas dieron las mismas categorías, advertencias y causas de rechazo por encuesta. Se comprobó la conversión, la aceptación de SurveyStructure y la creación de los controles Formly.
+Las 139 encuestas de las tres primeras filas produjeron formularios con preguntas. De las ocho sin preguntas para contestar, siete devolvieron «No groups found» y una sólo contenía grupos vacíos. Las cinco rechazadas contienen comparaciones con opciones inexistentes o con un tipo de respuesta incompatible; el HTML identifica cada expresión y las preguntas afectadas.
 
-Los botones agrupados, las estrellas y el deslizador con carita conservan los códigos de respuesta. Las configuraciones `display_type` y `slider_rating` con valores admitidos ya no generan advertencias. Las pruebas de navegador comprobaron selección, borrado, obligatoriedad y controles deshabilitados; las del servidor comprobaron códigos y preguntas dependientes. Las estrellas se comprobaron con preguntas de prueba locales: no hay una configuración de estrellas en estas definiciones guardadas.
+## Consulta de sólo lectura
 
-Las configuraciones de impresión, exportación para SPSS y gráficas de estadísticas se conservan en `source.originDetails`, sin generar advertencias de respuesta. Los temporizadores y el JavaScript del autor siguen sin ejecutarse; sus valores originales se conservan.
+El recolector bloqueó todas las operaciones remotas salvo abrir y cerrar su sesión, listar encuestas y leer propiedades de encuestas, idiomas, grupos y preguntas. También bloqueó la exportación de respuestas de participantes. No se publicaron encuestas, no se enviaron respuestas y no se modificaron ajustes de LimeSurvey.
 
-El [detalle JSON](encuestas.json) y las [preguntas originales incluidas en el HTML](REPORTE.html#preguntas-origen-118916) permiten revisar las causas. Aprobaron 616 pruebas del adaptador, incluidas las de Redis local desechable. Las dos pruebas que necesitan una instancia LimeSurvey accesible quedaron omitidas porque el servidor estaba caído; no se cuentan como aprobadas. También aprobaron las 195 de SurveyStructure, 96 del parser y 40 de diccionarios. Las pruebas de navegador aprobaron 71 casos en Ionic, 81 en Material y 81 en utils; las 494 pruebas del servidor aprobaron. La simplificación conserva las mismas líneas y ramas ejecutadas del adaptador y mantiene el catálogo completo en SurveyStructure. Estas pruebas no envían respuestas a producción ni recorren todas las pantallas de cada encuesta remota.
+Se procesaron dos encuestas a la vez, con un máximo compartido de ocho solicitudes simultáneas. Dos lecturas superaron el primer plazo de 120 segundos; se repitieron únicamente esas dos, con un plazo de 1 200 segundos. Ambas terminaron de leerse: una se convirtió y la otra presentó los mismos problemas de condiciones registrados anteriormente. Ninguna quedó clasificada por un fallo de conexión o espera. Las fechas, las operaciones remotas y las versiones utilizadas están en [ejecucion.json](ejecucion.json).
+
+## Conversión y generación de formularios
+
+Se comprobó cada una de las 140 definiciones que llegaron a SurveyStructure: las 139 con preguntas y la que sólo contenía grupos. Se validó el contrato y se generaron Formly, su presentación por grupos y el diccionario con las bibliotecas locales actuales. Se guardaron los campos Formly como JSON y se comprobó que los temporizadores conservaran su configuración. Las comprobaciones adicionales de publicación identificaron la definición sin preguntas.
+
+Se convirtieron 60 temporizadores de tres encuestas. Dos preguntas tienen un aviso programado para cuando queden siete segundos, aunque su temporizador completo dura seis. Se descartó ese aviso y se conservaron la duración y la acción al terminar. El reporte muestra estos casos junto a las preguntas afectadas.
+
+Pasaron cinco pruebas del importador de temporizadores, tres del parser, tres de Ionic en Chrome y tres de Material en Chrome. Comprobaron cuenta regresiva, avisos, bloqueo al terminar, avance automático y restricciones de navegación con preguntas preparadas. No se contestaron manualmente todas las pantallas de las encuestas institucionales.
+
+## Imágenes
+
+Se encontraron 60 URL diferentes en las imágenes extraídas de las preguntas convertidas. Se consultaron sin credenciales los 47 enlaces de los dominios públicos del C3 admitidos: siete devolvieron imágenes y 40 no estuvieron disponibles. Entre las causas hay respuestas 404 y redirecciones que unen el dominio con la ruta sin una barra. Los 13 enlaces de otros servidores quedaron sin consultar; el reporte los identifica así.
+
+La comprobación de imágenes se presenta por separado del resultado de conversión. Cada URL conserva la pregunta a la que pertenece y el resultado observado. Los enlaces HTTP requieren además revisar su carga desde una aplicación HTTPS.
+
+## Revisión del reporte publicado
+
+Pasaron diez pruebas del recolector y de las explicaciones del reporte, incluidas el bloqueo de escrituras, las referencias entre encuestas y la conservación de fechas al reutilizar evidencia anterior. En Chrome se comprobaron filtros, búsqueda y vista móvil. Las pruebas del generador comprobaron el tratamiento del HTML y JavaScript como datos.
+
+El [detalle por encuesta](encuestas.json) conserva los diagnósticos técnicos. El [HTML](REPORTE.html) muestra el texto de las preguntas afectadas y sus expresiones o ajustes. Las definiciones completas y los programas JavaScript no se publican en esta actualización. No se incluyen respuestas de participantes ni credenciales. El reporte de la segunda cuenta conserva sus cuatro archivos originales sin cambios.
