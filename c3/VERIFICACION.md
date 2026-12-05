@@ -38,3 +38,24 @@ La comprobación de imágenes se presenta por separado del resultado de conversi
 Pasaron trece pruebas del recolector y de las explicaciones del reporte, incluidas el bloqueo de escrituras, las referencias entre encuestas y la conservación de fechas al reutilizar evidencia anterior. En Chrome se comprobaron filtros, búsqueda y vista móvil. Las pruebas del generador comprobaron el tratamiento del HTML y JavaScript como datos.
 
 El [detalle por encuesta](encuestas.json) conserva los diagnósticos técnicos. El [HTML](REPORTE.html) muestra el texto de las preguntas afectadas y sus expresiones o ajustes. La sección «Preguntas originales recibidas de LimeSurvey» conserva el JSON de las preguntas de las 37 encuestas con incidencias para las que se recibió una definición. Incluye los programas escritos en esas preguntas como texto, sin ejecutarlos. Las otras siete encuestas con incidencias no devolvieron grupos y no permitieron consultar sus preguntas. No se incluyen respuestas de participantes ni credenciales. El reporte de la segunda cuenta conserva sus cuatro archivos originales sin cambios.
+
+## Revisión local del 5 de diciembre de 2026
+
+Se reprocesaron las preguntas archivadas de las 37 encuestas con el adaptador actualizado. Se reconstruyeron los grupos a partir de los identificadores y las expresiones disponibles en las preguntas. Esta comprobación reproduce la normalización de las preguntas conservadas. Las cifras y los enlaces del reporte principal corresponden a la consulta histórica del 3 de noviembre.
+
+| Resultado de la revisión local | Encuestas |
+| --- | ---: |
+| Convertidas con advertencias | 25 |
+| Convertidas con preguntas omitidas | 6 |
+| Rechazadas por condiciones incompatibles | 5 |
+| Sin preguntas archivadas | 1 |
+
+«EJEMPLO DE FOTOS» (463558) y «Fotos (Seguimiento 1076)» (297757) conservaron 28 temporizadores cada una. El adaptador lee los mensajes localizados de RC2. En ambas, el segundo aviso de `Q00` solicita siete segundos en un plazo total de seis. Se conservan el valor y el mensaje como diagnósticos, y se aplica el plazo original y el bloqueo al vencer. Los cuatro temporizadores de «FOTOS PRUEBA 1» (216212) forman parte de la consulta histórica y sus preguntas no están en las 37 definiciones archivadas.
+
+La exportación LSS 355 de «Fotos (Seguimiento 1076)» tiene SID 142914. La copia corregida incorpora las imágenes suministradas y conserva las 31 preguntas y los 28 temporizadores en SurveyStructure. Los enlaces del catálogo del C3 requieren sus propias correcciones en LimeSurvey para que una importación directa pueda recuperar esas imágenes.
+
+## Incidencias corregibles en origen
+
+- En 548877, 118916, 146893 y 557267 hay condiciones que apuntan a opciones ausentes. Por ejemplo, `P8` en 557267 compara `P7` con `A7`, que no figura entre sus opciones. Revisar cuál era la opción prevista o restaurarla en LimeSurvey.
+- En 512678, `SL28` usa un comparador de orden sobre la selección múltiple `SL26`. Expresar la intención como pertenencia a una opción, como conteo de selecciones o como comparación escalar sobre la pregunta que corresponda.
+- Las seis conversiones parciales requieren revisar códigos duplicados, opciones vacías, referencias incompletas y tipos excluidos. Los grupos vacíos se pueden completar en el origen. Los scripts del autor que la encuesta necesite para validación o navegación requieren una regla equivalente en el contrato.
