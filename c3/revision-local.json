@@ -1,0 +1,320 @@
+{
+  "fecha": "2026-12-06",
+  "alcance": "Conversión local de las preguntas archivadas del C3. La comprobación de los enlaces de imágenes corresponde a la consulta original.",
+  "archivosRevisados": 37,
+  "encuestasConvertidas": 36,
+  "sinPreguntas": 1,
+  "conPreguntasOmitidas": 5,
+  "avisosEn31EncuestasComparables": {
+    "consultaOriginal": 161,
+    "revisionLocal": 157
+  },
+  "avisosEnCincoEncuestasRecuperadas": 47,
+  "encuestas": [
+    {
+      "sid": "762687",
+      "resultado": "convertida",
+      "preguntasConvertidas": 14,
+      "avisos": {}
+    },
+    {
+      "sid": "548877",
+      "resultado": "convertida",
+      "preguntasConvertidas": 317,
+      "avisos": {
+        "MISSING_CONDITION_REFERENCE": 2
+      },
+      "nota": "GUB9999 compara q0r611 con 13 y gubern00001 compara q0r828 con A13. Esas opciones faltan. Las comparaciones válidas se conservaron."
+    },
+    {
+      "sid": "118916",
+      "resultado": "convertida",
+      "preguntasConvertidas": 278,
+      "avisos": {
+        "MISSING_CONDITION_REFERENCE": 38
+      },
+      "nota": "Cuatro preguntas comparan q24, q0r34, q0r381 o q0r14 con códigos ausentes de sus listas. Las comparaciones válidas se conservaron."
+    },
+    {
+      "sid": "372328",
+      "resultado": "convertida",
+      "preguntasConvertidas": 165,
+      "avisos": {
+        "MISSING_CONDITION_REFERENCE": 12,
+        "EMPTY_OPTIONS": 2
+      },
+      "nota": "TrabajoEducativo y DSemTraEduca son listas sin opciones de respuesta."
+    },
+    {
+      "sid": "512678",
+      "resultado": "convertida",
+      "preguntasConvertidas": 110,
+      "avisos": {
+        "UNSUPPORTED_SOURCE_EXPRESSION": 1
+      },
+      "nota": "SL28 compara la selección múltiple SL26 con SQ001 usando >. La encuesta se convirtió y conservó el aviso sobre esa regla."
+    },
+    {
+      "sid": "675185",
+      "resultado": "convertida",
+      "preguntasConvertidas": 144,
+      "avisos": {
+        "MISSING_CONDITION_REFERENCE": 2
+      }
+    },
+    {
+      "sid": "394923",
+      "resultado": "convertida",
+      "preguntasConvertidas": 143,
+      "avisos": {
+        "MISSING_CONDITION_REFERENCE": 2,
+        "EMPTY_OPTIONS": 1
+      },
+      "nota": "TipoAlcohol es de selección múltiple y no tiene subpreguntas ni opciones de respuesta."
+    },
+    {
+      "sid": "989765",
+      "resultado": "convertida",
+      "preguntasConvertidas": 72,
+      "avisos": {
+        "UNSUPPORTED_LOCATION_SETTING": 3
+      }
+    },
+    {
+      "sid": "748374",
+      "resultado": "convertida",
+      "preguntasConvertidas": 110,
+      "avisos": {
+        "SOURCE_SCRIPT_NOT_EXECUTED": 16
+      }
+    },
+    {
+      "sid": "471214",
+      "resultado": "convertida",
+      "preguntasConvertidas": 104,
+      "avisos": {
+        "SOURCE_SCRIPT_NOT_EXECUTED": 4
+      }
+    },
+    {
+      "sid": "357168",
+      "resultado": "convertida",
+      "preguntasConvertidas": 113,
+      "avisos": {
+        "SOURCE_SCRIPT_NOT_EXECUTED": 17
+      }
+    },
+    {
+      "sid": "131982",
+      "resultado": "convertida",
+      "preguntasConvertidas": 112,
+      "avisos": {
+        "SOURCE_SCRIPT_NOT_EXECUTED": 16
+      }
+    },
+    {
+      "sid": "536293",
+      "resultado": "convertida",
+      "preguntasConvertidas": 23,
+      "avisos": {
+        "UNCONVERTED_SOURCE_PROPERTY": 2
+      }
+    },
+    {
+      "sid": "293345",
+      "resultado": "convertida",
+      "preguntasConvertidas": 4,
+      "avisos": {
+        "UNSUPPORTED_LOCATION_SETTING": 4
+      }
+    },
+    {
+      "sid": "463558",
+      "resultado": "convertida",
+      "preguntasConvertidas": 31,
+      "avisos": {
+        "UNSUPPORTED_TIMER_SETTING": 2
+      }
+    },
+    {
+      "sid": "146893",
+      "resultado": "convertida",
+      "preguntasConvertidas": 1035,
+      "avisos": {
+        "MISSING_CONDITION_REFERENCE": 5
+      },
+      "nota": "GUB9999, gubern00001, BUG55, GUBW45 y gub56 comparan listas con opciones que faltan, principalmente 13 y A13."
+    },
+    {
+      "sid": "921577",
+      "resultado": "convertida",
+      "preguntasConvertidas": 973,
+      "avisos": {
+        "EMPTY_OPTIONS": 1,
+        "MISSING_CONDITION_REFERENCE": 1
+      },
+      "nota": "vk23 es una lista sin opciones de respuesta."
+    },
+    {
+      "sid": "755446",
+      "resultado": "convertida",
+      "preguntasConvertidas": 37,
+      "avisos": {
+        "UNSUPPORTED_LOCATION_SETTING": 4,
+        "MISSING_CONDITION_REFERENCE": 1,
+        "INVALID_VALIDATION": 1
+      }
+    },
+    {
+      "sid": "736384",
+      "resultado": "convertida",
+      "preguntasConvertidas": 33,
+      "avisos": {
+        "MISSING_CONDITION_REFERENCE": 1
+      }
+    },
+    {
+      "sid": "347718",
+      "resultado": "convertida",
+      "preguntasConvertidas": 23,
+      "avisos": {
+        "MISSING_CONDITION_REFERENCE": 1
+      }
+    },
+    {
+      "sid": "491116",
+      "resultado": "convertida",
+      "preguntasConvertidas": 23,
+      "avisos": {
+        "MISSING_CONDITION_REFERENCE": 1
+      }
+    },
+    {
+      "sid": "846548",
+      "resultado": "convertida",
+      "preguntasConvertidas": 32,
+      "avisos": {
+        "MISSING_CONDITION_REFERENCE": 1
+      }
+    },
+    {
+      "sid": "576522",
+      "resultado": "convertida",
+      "preguntasConvertidas": 25,
+      "avisos": {
+        "MISSING_CONDITION_REFERENCE": 1
+      }
+    },
+    {
+      "sid": "619755",
+      "resultado": "convertida",
+      "preguntasConvertidas": 232,
+      "avisos": {
+        "DUPLICATE_QUESTION_CODE": 1
+      },
+      "nota": "Dos preguntas usan el código EjercicioSemanal. Se conservó la primera y se omitió la otra para evitar que compartieran la misma clave."
+    },
+    {
+      "sid": "297757",
+      "resultado": "convertida",
+      "preguntasConvertidas": 31,
+      "avisos": {
+        "UNSUPPORTED_TIMER_SETTING": 2
+      }
+    },
+    {
+      "sid": "752241",
+      "resultado": "convertida",
+      "preguntasConvertidas": 63,
+      "avisos": {
+        "EMPTY_OPTIONS": 1
+      }
+    },
+    {
+      "sid": "262561",
+      "resultado": "convertida",
+      "preguntasConvertidas": 203,
+      "avisos": {
+        "MISSING_CONDITION_REFERENCE": 8
+      }
+    },
+    {
+      "sid": "371117",
+      "resultado": "convertida",
+      "preguntasConvertidas": 197,
+      "avisos": {
+        "MISSING_CONDITION_REFERENCE": 8
+      }
+    },
+    {
+      "sid": "931817",
+      "resultado": "convertida",
+      "preguntasConvertidas": 203,
+      "avisos": {
+        "MISSING_CONDITION_REFERENCE": 8
+      }
+    },
+    {
+      "sid": "865616",
+      "resultado": "convertida",
+      "preguntasConvertidas": 203,
+      "avisos": {
+        "MISSING_CONDITION_REFERENCE": 8
+      }
+    },
+    {
+      "sid": "458379",
+      "resultado": "convertida",
+      "preguntasConvertidas": 190,
+      "avisos": {
+        "MISSING_CONDITION_REFERENCE": 8
+      }
+    },
+    {
+      "sid": "671463",
+      "resultado": "convertida",
+      "preguntasConvertidas": 190,
+      "avisos": {
+        "MISSING_CONDITION_REFERENCE": 8
+      }
+    },
+    {
+      "sid": "453389",
+      "resultado": "convertida",
+      "preguntasConvertidas": 190,
+      "avisos": {
+        "MISSING_CONDITION_REFERENCE": 8
+      }
+    },
+    {
+      "sid": "365484",
+      "resultado": "convertida",
+      "preguntasConvertidas": 12,
+      "avisos": {}
+    },
+    {
+      "sid": "519326",
+      "resultado": "sin preguntas",
+      "preguntasConvertidas": 0,
+      "avisos": {}
+    },
+    {
+      "sid": "685954",
+      "resultado": "convertida",
+      "preguntasConvertidas": 4,
+      "avisos": {
+        "UNSUPPORTED_TYPE": 1
+      },
+      "nota": "CArga solicita subir un archivo, un tipo que el importador aún no convierte."
+    },
+    {
+      "sid": "557267",
+      "resultado": "convertida",
+      "preguntasConvertidas": 8,
+      "avisos": {
+        "MISSING_CONDITION_REFERENCE": 1
+      },
+      "nota": "P8 comprueba si P7 es «Otro» o A7. Se conservó «Otro» y se informó que A7 está ausente."
+    }
+  ]
+}

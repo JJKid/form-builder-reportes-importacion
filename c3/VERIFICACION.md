@@ -51,9 +51,9 @@ Se reprocesaron las preguntas archivadas de las 37 encuestas con el adaptador ac
 | Rechazadas por condiciones incompatibles | 5 |
 | Sin preguntas archivadas | 1 |
 
-«EJEMPLO DE FOTOS» (463558) y «Fotos (Seguimiento 1076)» (297757) conservaron 28 temporizadores cada una. El adaptador lee los mensajes localizados de RC2. En ambas, el segundo aviso de `Q00` solicita siete segundos en un plazo total de seis. Se conservan el valor y el mensaje como diagnósticos, y se aplica el plazo original y el bloqueo al vencer. Los cuatro temporizadores de «FOTOS PRUEBA 1» (216212) forman parte de la consulta histórica y sus preguntas no están en las 37 definiciones archivadas.
+«EJEMPLO DE FOTOS» (463558) y «Fotos (Seguimiento 1076)» (297757) conservaron 28 temporizadores cada una. El adaptador lee los mensajes de RC2 en el idioma de la encuesta. En ambas, el segundo aviso de `Q00` solicita siete segundos en un plazo total de seis. Se conservan el valor y el mensaje como diagnósticos, y se aplica el plazo original y el bloqueo al vencer. Los cuatro temporizadores de «FOTOS PRUEBA 1» (216212) forman parte de la consulta histórica y sus preguntas no están en las 37 definiciones archivadas.
 
-Un recorrido independiente con una encuesta sintética en LimeSurvey real comprobó por RC2 la cuenta de seis segundos, el aviso localizado, el bloqueo de respuesta y la conservación del temporizador al guardar y publicar en Form Builder.
+Un recorrido independiente con una encuesta sintética en LimeSurvey real comprobó por RC2 la cuenta de seis segundos, el aviso en el idioma de la encuesta, el bloqueo de respuesta y la conservación del temporizador al guardar y publicar en Form Builder.
 
 La exportación LSS 355 de «Fotos (Seguimiento 1076)» tiene SID 142914. La copia corregida incorpora las imágenes suministradas y conserva las 31 preguntas y los 28 temporizadores en SurveyStructure. Los enlaces del catálogo del C3 requieren sus propias correcciones en LimeSurvey para que una importación directa pueda recuperar esas imágenes.
 
@@ -62,4 +62,10 @@ La exportación LSS 355 de «Fotos (Seguimiento 1076)» tiene SID 142914. La cop
 - En 548877, 118916, 146893 y 557267 hay condiciones que apuntan a opciones ausentes. Por ejemplo, `P8` en 557267 compara `P7` con `A7`, que no figura entre sus opciones. Revisar cuál era la opción prevista o restaurarla en LimeSurvey.
 - En 512678, `SL28` usa un comparador de orden sobre la selección múltiple `SL26`. Expresar la intención como pertenencia a una opción, como conteo de selecciones o como comparación escalar sobre la pregunta que corresponda.
 - Las seis conversiones parciales requieren revisar códigos duplicados, opciones vacías, referencias incompletas y tipos excluidos. Los grupos vacíos se pueden completar en el origen. Los scripts del autor que la encuesta necesite para validación o navegación requieren una regla equivalente en el contrato.
-- En 762687 y 536293, la reconstrucción no volvió a emitir los avisos históricos sobre `other_replace_text` y `em_validation_q_tip`. Queda comprobar la etiqueta personalizada de «Otra» y la ayuda de validación localizadas en la conversión y en la interfaz.
+- En 762687 y 536293, la reconstrucción no volvió a emitir los avisos históricos sobre `other_replace_text` y `em_validation_q_tip`. Queda comprobar la etiqueta personalizada de «Otra» y la ayuda de validación en el idioma de la encuesta en la conversión y en la interfaz.
+
+## Revisión local del 6 de diciembre de 2026
+
+Se compararon los mismos 37 archivos de preguntas archivadas. Se convirtieron 36 y uno estaba vacío. Las cinco encuestas antes rechazadas ahora producen formularios y conservan 47 avisos sobre condiciones que usan opciones ausentes o comparan una selección múltiple como si fuera una única respuesta. Entre las 31 encuestas que ya se convertían, los avisos pasaron de 161 a 157. La pregunta Q2 de la encuesta 365484 recuperó sus dos escalas. Cinco encuestas conservan preguntas omitidas. Las 36 conversiones generaron sus campos Formly y sus diccionarios de respuestas. La [sección de revisión](REPORTE.html#revision-local) identifica las causas y la [descarga de resultados](revision-local.json) incluye cada encuesta comprobada.
+
+En la prueba con el LSS y las imágenes del ZIP de «Fotos (Seguimiento 1076)», Form Builder mostró 42 referencias con las imágenes incorporadas en el JSON de SurveyStructure. Los 29 enlaces del C3 y sus avisos se conservan abajo para comprobarlos desde otra computadora.

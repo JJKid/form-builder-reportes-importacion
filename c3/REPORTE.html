@@ -8,7 +8,26 @@
 <main><div class="eyebrow">Validación sin guardar · surveys.c3.unam.mx</div>
 <h1>Resultados de la importación de 152 encuestas</h1>
 <p>Consulta de sólo lectura del 3 de noviembre de 2026, con el código local actualizado de Form Builder.</p>
-<nav><a href="#resultados">Resultado de las 152 encuestas</a><a href="#causas">Encuestas agrupadas por causa</a><a class="original-question-link" href="#original-questions">Preguntas originales recibidas de LimeSurvey</a><a href="encuestas.csv">Descargar tabla CSV</a><a href="encuestas.json">Descargar detalle JSON</a><a href="../otra-cuenta/REPORTE.html">Reporte de las 37 encuestas</a></nav>
+<nav><a href="#revision-local">Revisión del 6 de diciembre</a><a href="#resultados">Resultado de las 152 encuestas</a><a href="#causas">Encuestas agrupadas por causa</a><a class="original-question-link" href="#original-questions">Preguntas originales recibidas de LimeSurvey</a><a href="encuestas.csv">Descargar tabla CSV</a><a href="encuestas.json">Descargar detalle JSON</a><a href="../otra-cuenta/REPORTE.html">Reporte de las 37 encuestas</a></nav>
+<section id="revision-local" class="notice">
+<h2>Revisión local del 6 de diciembre de 2026</h2>
+<p>Conversión local de las preguntas archivadas del C3. La comprobación de los enlaces de imágenes corresponde a la consulta original.</p>
+<p>Se convirtieron <strong>36 de los 37 archivos revisados</strong>. Un archivo estaba vacío. Las cinco encuestas que se habían rechazado ahora generan formularios y muestran 47 avisos sobre las reglas afectadas. En las 31 encuestas que ya se convertían, el número de avisos pasó de 161 a 157. La encuesta 365484 recuperó la pregunta Q2 de doble escala. Las 36 conversiones también generaron sus campos Formly y su diccionario de respuestas.</p>
+<h3>Encuestas recuperadas con avisos de condiciones</h3>
+<ul><li><a href="#sid-548877">B. Antecedentes personales (hermanos) (548877)</a> — GUB9999 compara q0r611 con 13 y gubern00001 compara q0r828 con A13. Esas opciones faltan. Las comparaciones válidas se conservaron.</li>
+<li><a href="#sid-118916">B. Antecedentes personales (pareja - amigos) (118916)</a> — Cuatro preguntas comparan q24, q0r34, q0r381 o q0r14 con códigos ausentes de sus listas. Las comparaciones válidas se conservaron.</li>
+<li><a href="#sid-146893">Encuesta alumnos licenciatura 2021 (146893)</a> — GUB9999, gubern00001, BUG55, GUBW45 y gub56 comparan listas con opciones que faltan, principalmente 13 y A13.</li>
+<li><a href="#sid-557267">Registro de integrantes del Colegio de Investigación Multidisciplinaria (557267)</a> — P8 comprueba si P7 es «Otro» o A7. Se conservó «Otro» y se informó que A7 está ausente.</li>
+<li><a href="#sid-512678">COVID-19 y Migración en Tijuana (512678)</a> — SL28 compara la selección múltiple SL26 con SQ001 usando &gt;. La encuesta se convirtió y conservó el aviso sobre esa regla.</li></ul>
+<h3>Encuestas que aún tienen preguntas omitidas</h3>
+<ul><li><a href="#sid-372328">CONDUCTOMA-Hábitos (372328)</a> — TrabajoEducativo y DSemTraEduca son listas sin opciones de respuesta.</li>
+<li><a href="#sid-394923">Cuestionario de Seguimiento 2014-2019 (394923)</a> — TipoAlcohol es de selección múltiple y no tiene subpreguntas ni opciones de respuesta.</li>
+<li><a href="#sid-921577">Encuesta alumnos licenciatura 2021-anterior (921577)</a> — vk23 es una lista sin opciones de respuesta.</li>
+<li><a href="#sid-619755">Encuesta inicial SALUDable (619755)</a> — Dos preguntas usan el código EjercicioSemanal. Se conservó la primera y se omitió la otra para evitar que compartieran la misma clave.</li>
+<li><a href="#sid-685954">Prueba-Tabaré (685954)</a> — CArga solicita subir un archivo, un tipo que el importador aún no convierte.</li></ul>
+<p><a href="#sid-297757">Fotos (Seguimiento 1076)</a> se verificó por separado con las imágenes incorporadas en el JSON. El reporte conserva los enlaces originales y el resultado histórico de su comprobación.</p>
+<p><a href="revision-local.json">Descargar el resultado de la revisión local</a> · <a href="VERIFICACION.md#revisión-local-del-6-de-diciembre-de-2026">Ver el alcance de la revisión</a></p>
+</section>
 <section id="cobertura"><h2>Cuánto se pudo convertir</h2>
 <p>139 de 152 encuestas (91,45 %) produjeron un formulario con preguntas. Las otras 13 corresponden a 5 importaciones rechazadas y 8 encuestas sin preguntas para contestar.</p>
 <p>En las 139 encuestas cuya conversión permitió comparar las preguntas recibidas y las generadas, Form Builder conservó <strong>9 141 de 9 148 preguntas (99,92 %)</strong>. Las 5 encuestas rechazadas no aportan preguntas a este cálculo.</p>
@@ -79,7 +98,7 @@
 </div></details></td></tr>
 <tr id="sid-548877" data-state="rejected" data-search="GUB9999  gubern00001 "><td><code>548877</code></td><td><b>B. Antecedentes personales (hermanos)</b>
 <small>Preguntas convertidas: 0 de 317</small>
-</td><td><span class="badge rejected">Rechazada</span></td><td><details class="survey-diagnostics"><summary>Ver causas y diagnóstico</summary><div class="diagnostic-body">
+</td><td><span class="badge rejected">Rechazada</span></td><td><details class="survey-diagnostics"><summary>Ver causas y diagnóstico</summary><div class="diagnostic-body"><p class="notice"><b>Revisión del 6 de diciembre</b> GUB9999 compara q0r611 con 13 y gubern00001 compara q0r828 con A13. Esas opciones faltan. Las comparaciones válidas se conservaron.</p>
 <ul class="causes">
 <li>
 <b>Pregunta: GUB9999</b>
@@ -94,7 +113,7 @@
 </div></details></td></tr>
 <tr id="sid-118916" data-state="rejected" data-search="q85678  q0r407  q0r459  q0r855 "><td><code>118916</code></td><td><b>B. Antecedentes personales (pareja - amigos)</b>
 <small>Preguntas convertidas: 0 de 278</small>
-</td><td><span class="badge rejected">Rechazada</span></td><td><details class="survey-diagnostics"><summary>Ver causas y diagnóstico</summary><div class="diagnostic-body">
+</td><td><span class="badge rejected">Rechazada</span></td><td><details class="survey-diagnostics"><summary>Ver causas y diagnóstico</summary><div class="diagnostic-body"><p class="notice"><b>Revisión del 6 de diciembre</b> Cuatro preguntas comparan q24, q0r34, q0r381 o q0r14 con códigos ausentes de sus listas. Las comparaciones válidas se conservaron.</p>
 <ul class="causes">
 <li>
 <b>Pregunta: q85678</b>
@@ -132,7 +151,7 @@
 </div></details></td></tr>
 <tr id="sid-372328" data-state="partial" data-search="DSemDesayunoLugar Entre semana, ¿Dónde desayunabas? Seleccione por orden de frecuencia. DSemDesayunoRegulari Entre semana, ¿Qué tan regular era tu horario para desayunar? DSemDesayunoCompania Entre semana cuando desayunas ¿te encontrabas acompañado? DSemHoraClases Entre semana, ¿A qué hora comienzaban tus clases? TrabajoEducativo  DSemTraEduca  SemanaComidaTiempoPl Entre semana, ¿Cuánto tiempo tardabas en comer cuando el plato ya estaba servido? SemanaComidaComo Entre semana, ¿Cómo considerabas que era tu comida? SemanaComidaLugar Entre semana, ¿Dónde comías entre semana? SemanaComidaHoraRegu Entre semana, ¿Qué tan regular era tu horario de comida? SemanaComidaAcompana Entre semana cuando comías, ¿te encontrabas acompañado? SemanaCenaTiempoPlat Entre semana, ¿Cuánto tiempo tardabas en cenar cuando el plato ya estaba servido? SemanaCenaComo Entre semana, ¿Cómo era tu cena? SemanaHoraCenarRegul Entre semana, ¿Qué tan regular era tu horario para cenar?"><td><code>372328</code></td><td><b>CONDUCTOMA-Hábitos</b>
 <small>Preguntas convertidas: 165 de 167</small>
-</td><td><span class="badge partial">Con preguntas omitidas</span></td><td><details class="survey-diagnostics"><summary>Ver causas y diagnóstico</summary><div class="diagnostic-body">
+</td><td><span class="badge partial">Con preguntas omitidas</span></td><td><details class="survey-diagnostics"><summary>Ver causas y diagnóstico</summary><div class="diagnostic-body"><p class="notice"><b>Revisión del 6 de diciembre</b> TrabajoEducativo y DSemTraEduca son listas sin opciones de respuesta.</p>
 <ul class="causes">
 <li>
 <b>Pregunta: DSemDesayunoLugar</b>
@@ -245,7 +264,7 @@
 </div></details></td></tr>
 <tr id="sid-512678" data-state="rejected" data-search="SL28 ¿Por qué iría a ese lugar? SL28 ¿Por qué iría a ese lugar? SL28 ¿Por qué iría a ese lugar?"><td><code>512678</code></td><td><b>COVID-19 y Migración en Tijuana</b>
 <small>Preguntas convertidas: 0 de 110</small>
-</td><td><span class="badge rejected">Rechazada</span></td><td><details class="survey-diagnostics"><summary>Ver causas y diagnóstico</summary><div class="diagnostic-body">
+</td><td><span class="badge rejected">Rechazada</span></td><td><details class="survey-diagnostics"><summary>Ver causas y diagnóstico</summary><div class="diagnostic-body"><p class="notice"><b>Revisión del 6 de diciembre</b> SL28 compara la selección múltiple SL26 con SQ001 usando &gt;. La encuesta se convirtió y conservó el aviso sobre esa regla.</p>
 <ul class="causes">
 <li>
 <b>Pregunta: SL28</b>
@@ -335,7 +354,7 @@
 </div></details></td></tr>
 <tr id="sid-394923" data-state="partial" data-search="TipoAlcohol ¿Qué tipo de alcohol bebe con más frecuencia? TipoAlcohol ¿Qué tipo de alcohol bebe con más frecuencia? CuantoCome1 En promedio, ¿cuantas unidades de alcohol toma por semana? (vasos, copas, shots)"><td><code>394923</code></td><td><b>Cuestionario de Seguimiento 2014-2019</b>
 <small>Preguntas convertidas: 143 de 144</small>
-</td><td><span class="badge partial">Con preguntas omitidas</span></td><td><details class="survey-diagnostics"><summary>Ver causas y diagnóstico</summary><div class="diagnostic-body">
+</td><td><span class="badge partial">Con preguntas omitidas</span></td><td><details class="survey-diagnostics"><summary>Ver causas y diagnóstico</summary><div class="diagnostic-body"><p class="notice"><b>Revisión del 6 de diciembre</b> TipoAlcohol es de selección múltiple y no tiene subpreguntas ni opciones de respuesta.</p>
 <ul class="causes">
 <li>
 <b>Pregunta: TipoAlcohol</b>
@@ -820,7 +839,7 @@
 </div></details></td></tr>
 <tr id="sid-463558" data-state="warning" data-search="Q00 ¿Qué ESCOGERÍA?"><td><code>463558</code></td><td><b>EJEMPLO DE FOTOS</b>
 <small>Preguntas convertidas: 31 de 31</small>
-</td><td><span class="badge warning">Con advertencias, sin preguntas omitidas</span></td><td><details class="survey-diagnostics"><summary>Ver causas y diagnóstico</summary><div class="diagnostic-body">
+</td><td><span class="badge warning">Con advertencias, sin preguntas omitidas</span></td><td><details class="survey-diagnostics"><summary>Ver causas y diagnóstico</summary><div class="diagnostic-body"><p class="notice"><b>Revisión del 6 de diciembre</b> La prueba con imágenes incorporadas en el JSON corresponde al ZIP de «Fotos (Seguimiento 1076)». Se conservan estos enlaces y sus avisos para comprobarlos desde otra computadora.</p>
 <ul class="causes">
 <li>
 <b>Pregunta: Q00</b>
@@ -829,35 +848,35 @@
 <p><b>Causa:</b> El aviso está programado para cuando queden 7 segundos, pero el temporizador completo dura 6 segundos. Ese aviso no se incorpora porque su umbral supera la duración total. El temporizador conserva su duración y la acción al terminar.</p></li>
 </ul>
 <details class="technical"><summary>Enlaces de imágenes: 29 no disponibles</summary><p>Esta comprobación de enlaces se informa por separado de la conversión. Se consultaron los dominios públicos del C3 admitidos; otros servidores quedaron sin consultar.</p><ul>
-<li><b>Q00</b><pre>https://www.c3.unam.mx/cuestionario/quesadillas.jpg</pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
-<li><b>Refresco</b><pre>http://www.c3.unam.mx/cuestionario/final/REFRESCO1.jpg</pre>No disponible en la comprobación. El servidor redirigió a una dirección mal formada, con el nombre del dominio unido a la ruta sin una barra.</li>
-<li><b>Refresco</b><pre>https://www.c3.unam.mx/cuestionario/sandwichjpg</pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
-<li><b>Jugo</b><pre>http://www.c3.unam.mx/cuestionario/final/JUGONARANJA1.jpg</pre>No disponible en la comprobación. El servidor redirigió a una dirección mal formada, con el nombre del dominio unido a la ruta sin una barra.</li>
-<li><b>Pastel</b><pre>http://www.c3.unam.mx/cuestionario/final/PASTEL1.jpg</pre>No disponible en la comprobación. El servidor redirigió a una dirección mal formada, con el nombre del dominio unido a la ruta sin una barra.</li>
-<li><b>Sopa</b><pre>https://www.c3.unam.mx/cuestionario/final/Diapositiva23.JPG</pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
-<li><b>Palomitas</b><pre>http://www.c3.unam.mx/cuestionario/final/PALOMITAS1.jpg</pre>No disponible en la comprobación. El servidor redirigió a una dirección mal formada, con el nombre del dominio unido a la ruta sin una barra.</li>
-<li><b>Pizza</b><pre>https://www.c3.unam.mx/cuestionario/final/Diapositiva13.JPG</pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
-<li><b>Sandwich</b><pre>https://www.c3.unam.mx/cuestionario/final/Diapositiva17.JPG</pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
-<li><b>PastayPollo</b><pre>https://www.c3.unam.mx/cuestionario/final/Diapositiva19.JPG</pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
-<li><b>PastaEnsalada</b><pre>https://www.c3.unam.mx/cuestionario/final/Diapositiva21.JPG</pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
-<li><b>EnsaladaPapa</b><pre>https://www.c3.unam.mx/cuestionario/final/Diapositiva26.JPG</pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
-<li><b>HuevoPan</b><pre>https://www.c3.unam.mx/cuestionario/final/Diapositiva28.JPG</pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
-<li><b>Ensalada</b><pre>https://www.c3.unam.mx/cuestionario/final/Diapositiva29.JPG</pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
-<li><b>EnsaladaFrutas</b><pre>https://www.c3.unam.mx/cuestionario/final/Diapositiva31.JPG</pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
-<li><b>Torta</b><pre>https://www.c3.unam.mx/cuestionario/final/Diapositiva33.JPG</pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
-<li><b>PastaSimple</b><pre>https://www.c3.unam.mx/cuestionario/final/PASTA2.jpg</pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
-<li><b>Pizza2</b><pre>https://www.c3.unam.mx/cuestionario/final/Diapositiva14.JPG</pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
-<li><b>Sopa2</b><pre>https://www.c3.unam.mx/cuestionario/final/Diapositiva24.JPG</pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
-<li><b>Sandwich2</b><pre>https://www.c3.unam.mx/cuestionario/final/Diapositiva18.JPG</pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
-<li><b>Refresco2</b><pre>https://www.c3.unam.mx/cuestionario/final/REFRESCO2.jpg</pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
-<li><b>Torta2</b><pre>https://www.c3.unam.mx/cuestionario/final/Diapositiva34.JPG</pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
-<li><b>Pastel2</b><pre>https://www.c3.unam.mx/cuestionario/final/PASTEL2.jpg</pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
-<li><b>EnsaladaFrutas2</b><pre>https://www.c3.unam.mx/cuestionario/final/Diapositiva32.JPG</pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
-<li><b>Palomitas2</b><pre>https://www.c3.unam.mx/cuestionario/final/PALOMITAS2.jpg</pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
-<li><b>Jugo2</b><pre>https://www.c3.unam.mx/cuestionario/final/JUGONARANJA2.jpg</pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
-<li><b>HuevoPan2</b><pre>https://www.c3.unam.mx/cuestionario/final/Diapositiva27.JPG</pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
-<li><b>Ensalada2</b><pre>https://www.c3.unam.mx/cuestionario/final/Diapositiva30.JPG</pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
-<li><b>PastayPollo2</b><pre>https://www.c3.unam.mx/cuestionario/final/Diapositiva20.JPG</pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
+<li><b>Q00</b><pre><a href="https://www.c3.unam.mx/cuestionario/quesadillas.jpg">https://www.c3.unam.mx/cuestionario/quesadillas.jpg</a></pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
+<li><b>Refresco</b><pre><a href="http://www.c3.unam.mx/cuestionario/final/REFRESCO1.jpg">http://www.c3.unam.mx/cuestionario/final/REFRESCO1.jpg</a></pre>No disponible en la comprobación. El servidor redirigió a una dirección mal formada, con el nombre del dominio unido a la ruta sin una barra.</li>
+<li><b>Refresco</b><pre><a href="https://www.c3.unam.mx/cuestionario/sandwichjpg">https://www.c3.unam.mx/cuestionario/sandwichjpg</a></pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
+<li><b>Jugo</b><pre><a href="http://www.c3.unam.mx/cuestionario/final/JUGONARANJA1.jpg">http://www.c3.unam.mx/cuestionario/final/JUGONARANJA1.jpg</a></pre>No disponible en la comprobación. El servidor redirigió a una dirección mal formada, con el nombre del dominio unido a la ruta sin una barra.</li>
+<li><b>Pastel</b><pre><a href="http://www.c3.unam.mx/cuestionario/final/PASTEL1.jpg">http://www.c3.unam.mx/cuestionario/final/PASTEL1.jpg</a></pre>No disponible en la comprobación. El servidor redirigió a una dirección mal formada, con el nombre del dominio unido a la ruta sin una barra.</li>
+<li><b>Sopa</b><pre><a href="https://www.c3.unam.mx/cuestionario/final/Diapositiva23.JPG">https://www.c3.unam.mx/cuestionario/final/Diapositiva23.JPG</a></pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
+<li><b>Palomitas</b><pre><a href="http://www.c3.unam.mx/cuestionario/final/PALOMITAS1.jpg">http://www.c3.unam.mx/cuestionario/final/PALOMITAS1.jpg</a></pre>No disponible en la comprobación. El servidor redirigió a una dirección mal formada, con el nombre del dominio unido a la ruta sin una barra.</li>
+<li><b>Pizza</b><pre><a href="https://www.c3.unam.mx/cuestionario/final/Diapositiva13.JPG">https://www.c3.unam.mx/cuestionario/final/Diapositiva13.JPG</a></pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
+<li><b>Sandwich</b><pre><a href="https://www.c3.unam.mx/cuestionario/final/Diapositiva17.JPG">https://www.c3.unam.mx/cuestionario/final/Diapositiva17.JPG</a></pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
+<li><b>PastayPollo</b><pre><a href="https://www.c3.unam.mx/cuestionario/final/Diapositiva19.JPG">https://www.c3.unam.mx/cuestionario/final/Diapositiva19.JPG</a></pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
+<li><b>PastaEnsalada</b><pre><a href="https://www.c3.unam.mx/cuestionario/final/Diapositiva21.JPG">https://www.c3.unam.mx/cuestionario/final/Diapositiva21.JPG</a></pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
+<li><b>EnsaladaPapa</b><pre><a href="https://www.c3.unam.mx/cuestionario/final/Diapositiva26.JPG">https://www.c3.unam.mx/cuestionario/final/Diapositiva26.JPG</a></pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
+<li><b>HuevoPan</b><pre><a href="https://www.c3.unam.mx/cuestionario/final/Diapositiva28.JPG">https://www.c3.unam.mx/cuestionario/final/Diapositiva28.JPG</a></pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
+<li><b>Ensalada</b><pre><a href="https://www.c3.unam.mx/cuestionario/final/Diapositiva29.JPG">https://www.c3.unam.mx/cuestionario/final/Diapositiva29.JPG</a></pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
+<li><b>EnsaladaFrutas</b><pre><a href="https://www.c3.unam.mx/cuestionario/final/Diapositiva31.JPG">https://www.c3.unam.mx/cuestionario/final/Diapositiva31.JPG</a></pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
+<li><b>Torta</b><pre><a href="https://www.c3.unam.mx/cuestionario/final/Diapositiva33.JPG">https://www.c3.unam.mx/cuestionario/final/Diapositiva33.JPG</a></pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
+<li><b>PastaSimple</b><pre><a href="https://www.c3.unam.mx/cuestionario/final/PASTA2.jpg">https://www.c3.unam.mx/cuestionario/final/PASTA2.jpg</a></pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
+<li><b>Pizza2</b><pre><a href="https://www.c3.unam.mx/cuestionario/final/Diapositiva14.JPG">https://www.c3.unam.mx/cuestionario/final/Diapositiva14.JPG</a></pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
+<li><b>Sopa2</b><pre><a href="https://www.c3.unam.mx/cuestionario/final/Diapositiva24.JPG">https://www.c3.unam.mx/cuestionario/final/Diapositiva24.JPG</a></pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
+<li><b>Sandwich2</b><pre><a href="https://www.c3.unam.mx/cuestionario/final/Diapositiva18.JPG">https://www.c3.unam.mx/cuestionario/final/Diapositiva18.JPG</a></pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
+<li><b>Refresco2</b><pre><a href="https://www.c3.unam.mx/cuestionario/final/REFRESCO2.jpg">https://www.c3.unam.mx/cuestionario/final/REFRESCO2.jpg</a></pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
+<li><b>Torta2</b><pre><a href="https://www.c3.unam.mx/cuestionario/final/Diapositiva34.JPG">https://www.c3.unam.mx/cuestionario/final/Diapositiva34.JPG</a></pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
+<li><b>Pastel2</b><pre><a href="https://www.c3.unam.mx/cuestionario/final/PASTEL2.jpg">https://www.c3.unam.mx/cuestionario/final/PASTEL2.jpg</a></pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
+<li><b>EnsaladaFrutas2</b><pre><a href="https://www.c3.unam.mx/cuestionario/final/Diapositiva32.JPG">https://www.c3.unam.mx/cuestionario/final/Diapositiva32.JPG</a></pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
+<li><b>Palomitas2</b><pre><a href="https://www.c3.unam.mx/cuestionario/final/PALOMITAS2.jpg">https://www.c3.unam.mx/cuestionario/final/PALOMITAS2.jpg</a></pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
+<li><b>Jugo2</b><pre><a href="https://www.c3.unam.mx/cuestionario/final/JUGONARANJA2.jpg">https://www.c3.unam.mx/cuestionario/final/JUGONARANJA2.jpg</a></pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
+<li><b>HuevoPan2</b><pre><a href="https://www.c3.unam.mx/cuestionario/final/Diapositiva27.JPG">https://www.c3.unam.mx/cuestionario/final/Diapositiva27.JPG</a></pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
+<li><b>Ensalada2</b><pre><a href="https://www.c3.unam.mx/cuestionario/final/Diapositiva30.JPG">https://www.c3.unam.mx/cuestionario/final/Diapositiva30.JPG</a></pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
+<li><b>PastayPollo2</b><pre><a href="https://www.c3.unam.mx/cuestionario/final/Diapositiva20.JPG">https://www.c3.unam.mx/cuestionario/final/Diapositiva20.JPG</a></pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
 </ul></details>
 <p><a class="original-question-link" href="#preguntas-origen-463558">Preguntas originales de esta encuesta (JSON)</a></p>
 </div></details></td></tr>
@@ -868,7 +887,7 @@
 </div></details></td></tr>
 <tr id="sid-146893" data-state="rejected" data-search="GUB9999  gubern00001  BUG55  GUBW45  gub56 "><td><code>146893</code></td><td><b>Encuesta alumnos licenciatura 2021</b>
 <small>Preguntas convertidas: 0 de 1035</small>
-</td><td><span class="badge rejected">Rechazada</span></td><td><details class="survey-diagnostics"><summary>Ver causas y diagnóstico</summary><div class="diagnostic-body">
+</td><td><span class="badge rejected">Rechazada</span></td><td><details class="survey-diagnostics"><summary>Ver causas y diagnóstico</summary><div class="diagnostic-body"><p class="notice"><b>Revisión del 6 de diciembre</b> GUB9999, gubern00001, BUG55, GUBW45 y gub56 comparan listas con opciones que faltan, principalmente 13 y A13.</p>
 <ul class="causes">
 <li>
 <b>Pregunta: GUB9999</b>
@@ -903,7 +922,7 @@
 </div></details></td></tr>
 <tr id="sid-921577" data-state="partial" data-search="vk23 En campaña de vacunación contra Influenza ¿Se vacuna? q0r945 "><td><code>921577</code></td><td><b>Encuesta alumnos licenciatura 2021-anterior</b>
 <small>Preguntas convertidas: 973 de 974</small>
-</td><td><span class="badge partial">Con preguntas omitidas</span></td><td><details class="survey-diagnostics"><summary>Ver causas y diagnóstico</summary><div class="diagnostic-body">
+</td><td><span class="badge partial">Con preguntas omitidas</span></td><td><details class="survey-diagnostics"><summary>Ver causas y diagnóstico</summary><div class="diagnostic-body"><p class="notice"><b>Revisión del 6 de diciembre</b> vk23 es una lista sin opciones de respuesta.</p>
 <ul class="causes">
 <li>
 <b>Pregunta: vk23</b>
@@ -1073,7 +1092,7 @@
 </div></details></td></tr>
 <tr id="sid-619755" data-state="partial" data-search="EjercicioSemanal ¿Cuántas HORAS entre semana hace ejercicio actualmente?"><td><code>619755</code></td><td><b>Encuesta inicial SALUDable</b>
 <small>Preguntas convertidas: 232 de 233</small>
-</td><td><span class="badge partial">Con preguntas omitidas</span></td><td><details class="survey-diagnostics"><summary>Ver causas y diagnóstico</summary><div class="diagnostic-body">
+</td><td><span class="badge partial">Con preguntas omitidas</span></td><td><details class="survey-diagnostics"><summary>Ver causas y diagnóstico</summary><div class="diagnostic-body"><p class="notice"><b>Revisión del 6 de diciembre</b> Dos preguntas usan el código EjercicioSemanal. Se conservó la primera y se omitió la otra para evitar que compartieran la misma clave.</p>
 <ul class="causes">
 <li>
 <b>Pregunta: EjercicioSemanal</b>
@@ -1348,7 +1367,7 @@
 </div></details></td></tr>
 <tr id="sid-297757" data-state="warning" data-search="Q00 ¿Qué ESCOGERÍA?"><td><code>297757</code></td><td><b>Fotos (Seguimiento 1076)</b>
 <small>Preguntas convertidas: 31 de 31</small>
-</td><td><span class="badge warning">Con advertencias, sin preguntas omitidas</span></td><td><details class="survey-diagnostics"><summary>Ver causas y diagnóstico</summary><div class="diagnostic-body">
+</td><td><span class="badge warning">Con advertencias, sin preguntas omitidas</span></td><td><details class="survey-diagnostics"><summary>Ver causas y diagnóstico</summary><div class="diagnostic-body"><p class="notice"><b>Revisión del 6 de diciembre</b> En la prueba con el LSS y las imágenes del ZIP de «Fotos (Seguimiento 1076)», Form Builder mostró 42 referencias con las imágenes incorporadas en el JSON de SurveyStructure. Los 29 enlaces del C3 y sus avisos se conservan abajo para comprobarlos desde otra computadora.</p>
 <ul class="causes">
 <li>
 <b>Pregunta: Q00</b>
@@ -1357,35 +1376,35 @@
 <p><b>Causa:</b> El aviso está programado para cuando queden 7 segundos, pero el temporizador completo dura 6 segundos. Ese aviso no se incorpora porque su umbral supera la duración total. El temporizador conserva su duración y la acción al terminar.</p></li>
 </ul>
 <details class="technical"><summary>Enlaces de imágenes: 29 no disponibles</summary><p>Esta comprobación de enlaces se informa por separado de la conversión. Se consultaron los dominios públicos del C3 admitidos; otros servidores quedaron sin consultar.</p><ul>
-<li><b>Q00</b><pre>https://www.c3.unam.mx/cuestionario/quesadillas.jpg</pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
-<li><b>Refresco</b><pre>http://www.c3.unam.mx/cuestionario/final/REFRESCO1.jpg</pre>No disponible en la comprobación. El servidor redirigió a una dirección mal formada, con el nombre del dominio unido a la ruta sin una barra.</li>
-<li><b>Refresco</b><pre>https://www.c3.unam.mx/cuestionario/sandwichjpg</pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
-<li><b>Jugo</b><pre>http://www.c3.unam.mx/cuestionario/final/JUGONARANJA1.jpg</pre>No disponible en la comprobación. El servidor redirigió a una dirección mal formada, con el nombre del dominio unido a la ruta sin una barra.</li>
-<li><b>Pastel</b><pre>http://www.c3.unam.mx/cuestionario/final/PASTEL1.jpg</pre>No disponible en la comprobación. El servidor redirigió a una dirección mal formada, con el nombre del dominio unido a la ruta sin una barra.</li>
-<li><b>Sopa</b><pre>https://www.c3.unam.mx/cuestionario/final/Diapositiva23.JPG</pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
-<li><b>Palomitas</b><pre>http://www.c3.unam.mx/cuestionario/final/PALOMITAS1.jpg</pre>No disponible en la comprobación. El servidor redirigió a una dirección mal formada, con el nombre del dominio unido a la ruta sin una barra.</li>
-<li><b>Pizza</b><pre>https://www.c3.unam.mx/cuestionario/final/Diapositiva13.JPG</pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
-<li><b>Sandwich</b><pre>https://www.c3.unam.mx/cuestionario/final/SANDWICHCHICO1.jpg</pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
-<li><b>PastayPollo</b><pre>https://www.c3.unam.mx/cuestionario/final/Diapositiva19.JPG</pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
-<li><b>PastaEnsalada</b><pre>https://www.c3.unam.mx/cuestionario/final/Diapositiva21.JPG</pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
-<li><b>EnsaladaPapa</b><pre>https://www.c3.unam.mx/cuestionario/final/Diapositiva26.JPG</pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
-<li><b>HuevoPan</b><pre>https://www.c3.unam.mx/cuestionario/final/Diapositiva28.JPG</pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
-<li><b>Ensalada</b><pre>https://www.c3.unam.mx/cuestionario/final/Diapositiva29.JPG</pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
-<li><b>EnsaladaFrutas</b><pre>https://www.c3.unam.mx/cuestionario/final/Diapositiva31.JPG</pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
-<li><b>Torta</b><pre>https://www.c3.unam.mx/cuestionario/final/Diapositiva33.JPG</pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
-<li><b>PastaSimple</b><pre>https://www.c3.unam.mx/cuestionario/final/PASTA2.jpg</pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
-<li><b>Pizza2</b><pre>https://www.c3.unam.mx/cuestionario/final/Diapositiva14.JPG</pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
-<li><b>Sopa2</b><pre>https://www.c3.unam.mx/cuestionario/final/Diapositiva24.JPG</pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
-<li><b>Sandwich2</b><pre>https://www.c3.unam.mx/cuestionario/final/SANDWICHCHICO2.jpg</pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
-<li><b>Refresco2</b><pre>https://www.c3.unam.mx/cuestionario/final/REFRESCO2.jpg</pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
-<li><b>Torta2</b><pre>https://www.c3.unam.mx/cuestionario/final/Diapositiva34.JPG</pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
-<li><b>Pastel2</b><pre>https://www.c3.unam.mx/cuestionario/final/PASTEL2.jpg</pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
-<li><b>EnsaladaFrutas2</b><pre>https://www.c3.unam.mx/cuestionario/final/Diapositiva32.JPG</pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
-<li><b>Palomitas2</b><pre>https://www.c3.unam.mx/cuestionario/final/PALOMITAS2.jpg</pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
-<li><b>Jugo2</b><pre>https://www.c3.unam.mx/cuestionario/final/JUGONARANJA2.jpg</pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
-<li><b>HuevoPan2</b><pre>https://www.c3.unam.mx/cuestionario/final/Diapositiva27.JPG</pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
-<li><b>Ensalada2</b><pre>https://www.c3.unam.mx/cuestionario/final/Diapositiva30.JPG</pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
-<li><b>PastayPollo2</b><pre>https://www.c3.unam.mx/cuestionario/final/Diapositiva20.JPG</pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
+<li><b>Q00</b><pre><a href="https://www.c3.unam.mx/cuestionario/quesadillas.jpg">https://www.c3.unam.mx/cuestionario/quesadillas.jpg</a></pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
+<li><b>Refresco</b><pre><a href="http://www.c3.unam.mx/cuestionario/final/REFRESCO1.jpg">http://www.c3.unam.mx/cuestionario/final/REFRESCO1.jpg</a></pre>No disponible en la comprobación. El servidor redirigió a una dirección mal formada, con el nombre del dominio unido a la ruta sin una barra.</li>
+<li><b>Refresco</b><pre><a href="https://www.c3.unam.mx/cuestionario/sandwichjpg">https://www.c3.unam.mx/cuestionario/sandwichjpg</a></pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
+<li><b>Jugo</b><pre><a href="http://www.c3.unam.mx/cuestionario/final/JUGONARANJA1.jpg">http://www.c3.unam.mx/cuestionario/final/JUGONARANJA1.jpg</a></pre>No disponible en la comprobación. El servidor redirigió a una dirección mal formada, con el nombre del dominio unido a la ruta sin una barra.</li>
+<li><b>Pastel</b><pre><a href="http://www.c3.unam.mx/cuestionario/final/PASTEL1.jpg">http://www.c3.unam.mx/cuestionario/final/PASTEL1.jpg</a></pre>No disponible en la comprobación. El servidor redirigió a una dirección mal formada, con el nombre del dominio unido a la ruta sin una barra.</li>
+<li><b>Sopa</b><pre><a href="https://www.c3.unam.mx/cuestionario/final/Diapositiva23.JPG">https://www.c3.unam.mx/cuestionario/final/Diapositiva23.JPG</a></pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
+<li><b>Palomitas</b><pre><a href="http://www.c3.unam.mx/cuestionario/final/PALOMITAS1.jpg">http://www.c3.unam.mx/cuestionario/final/PALOMITAS1.jpg</a></pre>No disponible en la comprobación. El servidor redirigió a una dirección mal formada, con el nombre del dominio unido a la ruta sin una barra.</li>
+<li><b>Pizza</b><pre><a href="https://www.c3.unam.mx/cuestionario/final/Diapositiva13.JPG">https://www.c3.unam.mx/cuestionario/final/Diapositiva13.JPG</a></pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
+<li><b>Sandwich</b><pre><a href="https://www.c3.unam.mx/cuestionario/final/SANDWICHCHICO1.jpg">https://www.c3.unam.mx/cuestionario/final/SANDWICHCHICO1.jpg</a></pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
+<li><b>PastayPollo</b><pre><a href="https://www.c3.unam.mx/cuestionario/final/Diapositiva19.JPG">https://www.c3.unam.mx/cuestionario/final/Diapositiva19.JPG</a></pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
+<li><b>PastaEnsalada</b><pre><a href="https://www.c3.unam.mx/cuestionario/final/Diapositiva21.JPG">https://www.c3.unam.mx/cuestionario/final/Diapositiva21.JPG</a></pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
+<li><b>EnsaladaPapa</b><pre><a href="https://www.c3.unam.mx/cuestionario/final/Diapositiva26.JPG">https://www.c3.unam.mx/cuestionario/final/Diapositiva26.JPG</a></pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
+<li><b>HuevoPan</b><pre><a href="https://www.c3.unam.mx/cuestionario/final/Diapositiva28.JPG">https://www.c3.unam.mx/cuestionario/final/Diapositiva28.JPG</a></pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
+<li><b>Ensalada</b><pre><a href="https://www.c3.unam.mx/cuestionario/final/Diapositiva29.JPG">https://www.c3.unam.mx/cuestionario/final/Diapositiva29.JPG</a></pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
+<li><b>EnsaladaFrutas</b><pre><a href="https://www.c3.unam.mx/cuestionario/final/Diapositiva31.JPG">https://www.c3.unam.mx/cuestionario/final/Diapositiva31.JPG</a></pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
+<li><b>Torta</b><pre><a href="https://www.c3.unam.mx/cuestionario/final/Diapositiva33.JPG">https://www.c3.unam.mx/cuestionario/final/Diapositiva33.JPG</a></pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
+<li><b>PastaSimple</b><pre><a href="https://www.c3.unam.mx/cuestionario/final/PASTA2.jpg">https://www.c3.unam.mx/cuestionario/final/PASTA2.jpg</a></pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
+<li><b>Pizza2</b><pre><a href="https://www.c3.unam.mx/cuestionario/final/Diapositiva14.JPG">https://www.c3.unam.mx/cuestionario/final/Diapositiva14.JPG</a></pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
+<li><b>Sopa2</b><pre><a href="https://www.c3.unam.mx/cuestionario/final/Diapositiva24.JPG">https://www.c3.unam.mx/cuestionario/final/Diapositiva24.JPG</a></pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
+<li><b>Sandwich2</b><pre><a href="https://www.c3.unam.mx/cuestionario/final/SANDWICHCHICO2.jpg">https://www.c3.unam.mx/cuestionario/final/SANDWICHCHICO2.jpg</a></pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
+<li><b>Refresco2</b><pre><a href="https://www.c3.unam.mx/cuestionario/final/REFRESCO2.jpg">https://www.c3.unam.mx/cuestionario/final/REFRESCO2.jpg</a></pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
+<li><b>Torta2</b><pre><a href="https://www.c3.unam.mx/cuestionario/final/Diapositiva34.JPG">https://www.c3.unam.mx/cuestionario/final/Diapositiva34.JPG</a></pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
+<li><b>Pastel2</b><pre><a href="https://www.c3.unam.mx/cuestionario/final/PASTEL2.jpg">https://www.c3.unam.mx/cuestionario/final/PASTEL2.jpg</a></pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
+<li><b>EnsaladaFrutas2</b><pre><a href="https://www.c3.unam.mx/cuestionario/final/Diapositiva32.JPG">https://www.c3.unam.mx/cuestionario/final/Diapositiva32.JPG</a></pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
+<li><b>Palomitas2</b><pre><a href="https://www.c3.unam.mx/cuestionario/final/PALOMITAS2.jpg">https://www.c3.unam.mx/cuestionario/final/PALOMITAS2.jpg</a></pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
+<li><b>Jugo2</b><pre><a href="https://www.c3.unam.mx/cuestionario/final/JUGONARANJA2.jpg">https://www.c3.unam.mx/cuestionario/final/JUGONARANJA2.jpg</a></pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
+<li><b>HuevoPan2</b><pre><a href="https://www.c3.unam.mx/cuestionario/final/Diapositiva27.JPG">https://www.c3.unam.mx/cuestionario/final/Diapositiva27.JPG</a></pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
+<li><b>Ensalada2</b><pre><a href="https://www.c3.unam.mx/cuestionario/final/Diapositiva30.JPG">https://www.c3.unam.mx/cuestionario/final/Diapositiva30.JPG</a></pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
+<li><b>PastayPollo2</b><pre><a href="https://www.c3.unam.mx/cuestionario/final/Diapositiva20.JPG">https://www.c3.unam.mx/cuestionario/final/Diapositiva20.JPG</a></pre>No disponible en la comprobación · HTTP 404. El servidor no devolvió un archivo de imagen utilizable.</li>
 </ul></details>
 <p><a class="original-question-link" href="#preguntas-origen-297757">Preguntas originales de esta encuesta (JSON)</a></p>
 </div></details></td></tr>
@@ -1790,7 +1809,7 @@
 </div></details></td></tr>
 <tr id="sid-365484" data-state="partial" data-search="Q2 Doble escala"><td><code>365484</code></td><td><b>Otra encuesta de prueba</b>
 <small>Preguntas convertidas: 11 de 12</small>
-</td><td><span class="badge partial">Con preguntas omitidas</span></td><td><details class="survey-diagnostics"><summary>Ver causas y diagnóstico</summary><div class="diagnostic-body">
+</td><td><span class="badge partial">Con preguntas omitidas</span></td><td><details class="survey-diagnostics"><summary>Ver causas y diagnóstico</summary><div class="diagnostic-body"><p class="notice"><b>Revisión del 6 de diciembre</b> La revisión local recuperó Q2 mediante el manejo general de las dos escalas.</p>
 <ul class="causes">
 <li>
 <b>Pregunta: Q2</b>
@@ -1881,7 +1900,7 @@
 </div></details></td></tr>
 <tr id="sid-685954" data-state="partial" data-search="CArga Sube tu foto"><td><code>685954</code></td><td><b>Prueba-Tabaré</b>
 <small>Preguntas convertidas: 4 de 5</small>
-</td><td><span class="badge partial">Con preguntas omitidas</span></td><td><details class="survey-diagnostics"><summary>Ver causas y diagnóstico</summary><div class="diagnostic-body">
+</td><td><span class="badge partial">Con preguntas omitidas</span></td><td><details class="survey-diagnostics"><summary>Ver causas y diagnóstico</summary><div class="diagnostic-body"><p class="notice"><b>Revisión del 6 de diciembre</b> CArga solicita subir un archivo, un tipo que el importador aún no convierte.</p>
 <ul class="causes">
 <li>
 <b>Pregunta: CArga</b>
@@ -1895,7 +1914,7 @@
 </div></details></td></tr>
 <tr id="sid-557267" data-state="rejected" data-search="P8 En caso de seleccionar “Otro”, especifique su nombramiento"><td><code>557267</code></td><td><b>Registro de integrantes del Colegio de Investigación Multidisciplinaria</b>
 <small>Preguntas convertidas: 0 de 8</small>
-</td><td><span class="badge rejected">Rechazada</span></td><td><details class="survey-diagnostics"><summary>Ver causas y diagnóstico</summary><div class="diagnostic-body">
+</td><td><span class="badge rejected">Rechazada</span></td><td><details class="survey-diagnostics"><summary>Ver causas y diagnóstico</summary><div class="diagnostic-body"><p class="notice"><b>Revisión del 6 de diciembre</b> P8 comprueba si P7 es «Otro» o A7. Se conservó «Otro» y se informó que A7 está ausente.</p>
 <ul class="causes">
 <li>
 <b>Pregunta: P8</b>
